@@ -198,7 +198,7 @@ wallet to connect to the electrs endpoint, normally:
 The public companion repository contains the DigiByte electrs implementation,
 Docker image configuration, and TrueNAS/Linux deployment instructions:
 
-[DigiByte electrs — public repository](https://github.com/digibyte-electrum/electrs)
+[DigiByte electrs — public repository](https://github.com/digibyte-electrum/digibyte-electrs)
 
 The electrs service indexes DigiByte transactions and provides fast wallet
 queries. It does not replace the full node, and the wallet does not connect to
